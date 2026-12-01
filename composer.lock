@@ -4161,16 +4161,16 @@
         },
         {
             "name": "owlwire/filament-ai-prompter",
-            "version": "v1.0.0",
+            "version": "v1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/owlwire/filament-ai-prompter.git",
-                "reference": "3ab4724b4b665d9dac6d6fad96d6210cd7d6ad3f"
+                "reference": "2b5f91cfaf6eecb84a843a13ed6fddb59e3aca5d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/owlwire/filament-ai-prompter/zipball/3ab4724b4b665d9dac6d6fad96d6210cd7d6ad3f",
-                "reference": "3ab4724b4b665d9dac6d6fad96d6210cd7d6ad3f",
+                "url": "https://api.github.com/repos/owlwire/filament-ai-prompter/zipball/2b5f91cfaf6eecb84a843a13ed6fddb59e3aca5d",
+                "reference": "2b5f91cfaf6eecb84a843a13ed6fddb59e3aca5d",
                 "shasum": ""
             },
             "require": {
@@ -4227,7 +4227,7 @@
                 "security": "https://github.com/owlwire/filament-ai-prompter/security/policy",
                 "source": "https://github.com/owlwire/filament-ai-prompter"
             },
-            "time": "2026-11-30T16:57:52+00:00"
+            "time": "2026-12-01T11:05:09+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
