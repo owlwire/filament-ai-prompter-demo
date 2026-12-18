@@ -4161,16 +4161,16 @@
         },
         {
             "name": "owlwire/filament-ai-prompter",
-            "version": "v1.3.0",
+            "version": "v1.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/owlwire/filament-ai-prompter.git",
-                "reference": "dc3ceb495910c8c353ebf6d7d2df65e53de33a0d"
+                "reference": "7789fae03dabcb6bf5f66cbd6fbf8a17967cc6ac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/owlwire/filament-ai-prompter/zipball/dc3ceb495910c8c353ebf6d7d2df65e53de33a0d",
-                "reference": "dc3ceb495910c8c353ebf6d7d2df65e53de33a0d",
+                "url": "https://api.github.com/repos/owlwire/filament-ai-prompter/zipball/7789fae03dabcb6bf5f66cbd6fbf8a17967cc6ac",
+                "reference": "7789fae03dabcb6bf5f66cbd6fbf8a17967cc6ac",
                 "shasum": ""
             },
             "require": {
@@ -4211,7 +4211,7 @@
                 }
             ],
             "description": "An AI assistant prompt for Filament panels: ask questions about your data, mention records with @ and run quick actions.",
-            "homepage": "https://github.com/owlwire/filament-ai-prompter",
+            "homepage": "https://owlwire.github.io",
             "keywords": [
                 "ai",
                 "assistant",
@@ -4227,7 +4227,7 @@
                 "security": "https://github.com/owlwire/filament-ai-prompter/security/policy",
                 "source": "https://github.com/owlwire/filament-ai-prompter"
             },
-            "time": "2026-12-01T12:09:17+00:00"
+            "time": "2026-12-18T23:23:36+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
